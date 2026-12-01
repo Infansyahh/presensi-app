@@ -9,7 +9,7 @@ mencatat kehadiran, lalu mengirim laporan ke orang tua via WhatsApp.
 | Lapisan | Teknologi |
 | --- | --- |
 | Backend | Node.js 18+, Express.js (ES Modules) |
-| Database | MySQL 8 / MariaDB (XAMPP), driver `mysql2` |
+| Database | MySQL 8 / MariaDB (XAMPP). , driver `mysql2` |
 | Frontend | React (Vite), Tailwind CSS, Lucide React |
 | Machine Learning | `@vladmandic/face-api` — berjalan **di browser** |
 | Notifikasi | WhatsApp Gateway (Fonnte / Wablas / Baileys) |
